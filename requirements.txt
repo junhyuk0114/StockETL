@@ -1,0 +1,6 @@
+pymysql
+pandas
+numpy
+requests
+sqlalchemy
+pykrx

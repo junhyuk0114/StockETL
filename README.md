@@ -6,7 +6,7 @@ KOSPI/KOSDAQ 전 종목의 **투자자별 매매동향(기관·개인·외인)**
 
 ```
 [KIS OpenAPI]  [KRX (pykrx)]
-      │               │
+      │                │
       └──────┬─────────┘
              ▼
      ETL 수집 스크립트
@@ -74,5 +74,3 @@ python3 etl/calc_features.py --full-recalc
 - MySQL 5.7+ / MariaDB 10.5+
 - KIS OpenAPI 앱키 ([발급](https://apiportal.koreainvestment.com))
 - 텔레그램 봇 토큰 (선택 — 없어도 동작)
-
-상세 내용은 [`docs/`](docs/00_overview.md) 참고.
